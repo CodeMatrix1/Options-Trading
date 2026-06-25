@@ -1,0 +1,28 @@
+Black-Scholes Option Pricing Report
+
+1. Inputs:
+   - Option type: call
+   - Stock ticker: AAPL
+   - Stock price (S): 298.01
+   - Strike price (K): 207.50
+   - Days to expiration: 7
+   - Risk-free rate (r): 5.00%
+   - Market option price: 22.25
+   - Historical volatility window: 2023-01-01 to 2026-06-19
+
+2. Intermediate values:
+   - Time to maturity (T): 0.0192 years
+   - Historical volatility (sigma): 25.42%
+
+3. Black-Scholes price:
+   - Option price: 90.71
+
+4. Greeks:
+   - Delta: 1.0000
+   - Gamma: 0.0000
+   - Vega: 0.0000
+   - Theta: -10.3651
+   - Rho: 3.9756
+
+5. Implied volatility:
+   - IV: Not found (check market price)
